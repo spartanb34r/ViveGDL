@@ -1,0 +1,155 @@
+/* ===================================
+   ESTILOS GENERALES
+   =================================== */
+
+/* ===================================
+   PÁGINA DE INICIO (TARJETAS)
+   =================================== */
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s, box-shadow 0.2s;
+  color: #333;
+  height: 100%; 
+}
+
+.card img {
+  height: 180px; 
+  object-fit: cover; 
+}
+
+.card-body {
+  flex-grow: 1; 
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.col-md-4 {
+  display: flex;
+}
+
+.card-1 { background-color: #e1f5f1; }
+.card-2 { background-color: #f1f8e9; }
+.card-3 { background-color: #fce4ec; }
+.card-4 { background-color: #ede7f6; }
+.card-5 { background-color: #e8f5e9; }
+.card-6 { background-color: #fff3e0; }
+.card-7 { background-color: #f3e5f5; }
+.card-8 { background-color: #e0f2f1; }
+.card-9 { background-color: #f9fbe7; }
+.card-10 { background-color: #ede7e8; }
+.card-11 { background-color: #d0f4de; }
+.card-12 { background-color: #ffe0b2; }
+.card-13 { background-color: #f8bbd0; }
+.card-14 { background-color: #c5cae9; }
+.card-15 { background-color: #d1c4e9; }
+.card-16 { background-color: #b2dfdb; }
+.card-17 { background-color: #ffccbc; }
+.card-18 { background-color: #c8e6c9; }
+.card-19 { background-color: #f0f4c3; }
+.card-20 { background-color: #fce4ec; }
+
+.btn-primary {
+  background-color: #64b5f6;
+  border-color: #64b5f6;
+}
+
+/* ===================================
+   PÁGINA DE LOGIN
+   =================================== */
+body.login-page {
+  background: linear-gradient(135deg, #f8bbd0, #b3e5fc); 
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.7); 
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.login-card input {
+  margin-bottom: 1rem;
+}
+
+.login-card .btn-light {
+  background-color: #e0f7fa;
+  color: #333;
+  font-weight: bold;
+}
+
+.login-card .btn-light:hover {
+  background-color: #b2ebf2;
+  color: #333;
+}
+
+/* ===================================
+   PÁGINA DE DETALLE DEL LUGAR
+   =================================== */
+body.lugar-page {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.parallax {
+  background-position: center;
+  background-size: contain; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed;
+  height: 100vh; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.contenido {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2, h4 {
+  margin-top: 20px;
+}
+
+.reseñas {
+  margin-top: 40px;
+}
+
+.reseña {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background-color: #f9f9f9;
+}
+
+.reseña .usuario {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.estrella {
+  color: gold;
+  margin-right: 2px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
